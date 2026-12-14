@@ -1,0 +1,56 @@
+2026-12-13 19:52:56 INFO  Utils:112 - [TestNG] Running:
+  C:\Selenium\Framework_Automate\grid-docker.xml
+
+2026-12-13 20:23:57 INFO  Utils:112 - [TestNG] Running:
+  C:\Selenium\Framework_Automate\Master.xml
+
+2026-12-13 20:25:22 INFO  Utils:112 - [TestNG] Running:
+  C:\Selenium\Framework_Automate\grid-docker.xml
+
+2026-12-13 20:29:36 INFO  Utils:112 - [TestNG] Running:
+  C:\Selenium\Framework_Automate\grid-docker.xml
+
+2026-12-13 20:29:46 INFO  TC01_AccountRegistration:33 - Test case execution started.................
+2026-12-13 20:29:46 INFO  TC01_AccountRegistration:41 - clicked on  my accountlink
+2026-12-13 20:29:47 INFO  TC01_AccountRegistration:43 - clicked on  my registerlink
+2026-12-13 20:29:47 INFO  TC01_AccountRegistration:50 - started giving inputs to the fields
+2026-12-13 20:29:49 INFO  TC01_AccountRegistration:89 - testcase complted.............................
+2026-12-13 20:29:52 INFO  TC_002_LoginTest:17 - **** Starting TC_002_LoginTest  ****
+2026-12-13 20:29:52 INFO  TC_002_LoginTest:24 - clicked on myaccount link on the home page..
+2026-12-13 20:29:52 INFO  TC_002_LoginTest:26 - clicked on login link under myaccount..
+2026-12-13 20:29:52 INFO  TC_002_LoginTest:30 - Entering valid email and password..
+2026-12-13 20:29:54 INFO  TC_002_LoginTest:34 - clicked on ligin button..
+2026-12-13 20:29:55 INFO  TC_002_LoginTest:48 - **** Finished TC_002_LoginTest  ****
+2026-12-13 23:31:09 INFO  TC01_AccountRegistration:33 - Test case execution started.................
+2026-12-13 23:31:09 INFO  TC01_AccountRegistration:41 - clicked on  my accountlink
+2026-12-13 23:31:10 INFO  TC01_AccountRegistration:43 - clicked on  my registerlink
+2026-12-13 23:31:10 INFO  TC01_AccountRegistration:50 - started giving inputs to the fields
+2026-12-13 23:31:13 INFO  TC01_AccountRegistration:89 - testcase complted.............................
+2026-12-13 23:31:15 INFO  TC_002_LoginTest:17 - **** Starting TC_002_LoginTest  ****
+2026-12-13 23:31:15 INFO  TC_002_LoginTest:24 - clicked on myaccount link on the home page..
+2026-12-13 23:31:16 INFO  TC_002_LoginTest:26 - clicked on login link under myaccount..
+2026-12-13 23:31:16 INFO  TC_002_LoginTest:30 - Entering valid email and password..
+2026-12-13 23:31:16 INFO  TC_002_LoginTest:34 - clicked on ligin button..
+2026-12-13 23:31:18 INFO  TC_002_LoginTest:48 - **** Finished TC_002_LoginTest  ****
+2026-12-13 23:38:38 INFO  TC01_AccountRegistration:33 - Test case execution started.................
+2026-12-13 23:38:38 INFO  TC01_AccountRegistration:41 - clicked on  my accountlink
+2026-12-13 23:38:39 INFO  TC01_AccountRegistration:43 - clicked on  my registerlink
+2026-12-13 23:38:39 INFO  TC01_AccountRegistration:50 - started giving inputs to the fields
+2026-12-13 23:38:42 INFO  TC01_AccountRegistration:89 - testcase complted.............................
+2026-12-13 23:38:44 INFO  TC_002_LoginTest:17 - **** Starting TC_002_LoginTest  ****
+2026-12-13 23:38:44 INFO  TC_002_LoginTest:24 - clicked on myaccount link on the home page..
+2026-12-13 23:38:44 INFO  TC_002_LoginTest:26 - clicked on login link under myaccount..
+2026-12-13 23:38:44 INFO  TC_002_LoginTest:30 - Entering valid email and password..
+2026-12-13 23:38:47 INFO  TC_002_LoginTest:34 - clicked on ligin button..
+2026-12-13 23:38:47 INFO  TC_002_LoginTest:48 - **** Finished TC_002_LoginTest  ****
+2026-12-13 23:54:01 INFO  TC01_AccountRegistration:33 - Test case execution started.................
+2026-12-13 23:54:02 INFO  TC01_AccountRegistration:41 - clicked on  my accountlink
+2026-12-13 23:54:02 INFO  TC01_AccountRegistration:43 - clicked on  my registerlink
+2026-12-13 23:54:02 INFO  TC01_AccountRegistration:50 - started giving inputs to the fields
+2026-12-13 23:54:05 INFO  TC01_AccountRegistration:89 - testcase complted.............................
+2026-12-13 23:54:08 INFO  TC_002_LoginTest:17 - **** Starting TC_002_LoginTest  ****
+2026-12-13 23:54:08 INFO  TC_002_LoginTest:24 - clicked on myaccount link on the home page..
+2026-12-13 23:54:08 INFO  TC_002_LoginTest:26 - clicked on login link under myaccount..
+2026-12-13 23:54:08 INFO  TC_002_LoginTest:30 - Entering valid email and password..
+2026-12-13 23:54:09 INFO  TC_002_LoginTest:34 - clicked on ligin button..
+2026-12-13 23:54:11 INFO  TC_002_LoginTest:48 - **** Finished TC_002_LoginTest  ****
